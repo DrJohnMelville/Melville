@@ -45,6 +45,7 @@
     <PackageVersion Include="System.Data.SqlClient" Version="4.9.1" />
     <PackageVersion Include="System.Drawing.Common" Version="10.0.9" />
     <PackageVersion Include="System.Reflection.DispatchProxy" Version="4.8.0" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
     <PackageVersion Include="System.Security.Principal.Windows" Version="5.0.0" />
     <PackageVersion Include="TokenServiceClient.Native" Version="0.4.3" />
     <PackageVersion Include="TokenServiceClient.Website" Version="0.4.3" />

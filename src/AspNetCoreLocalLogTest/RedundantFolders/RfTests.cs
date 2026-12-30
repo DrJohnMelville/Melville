@@ -19,7 +19,7 @@ public class RfTests
     public void FindNuPkg()
     {
         var folder = new MockDirectoryTreeBuilder("C:/release")
-            .Folder("net10.0")
+            .Folder("net11.0")
             .File("a.b.c.nupkg", "aa`")
             .File("a.b.c.nup1kg", "aa`")
             .Object;
@@ -36,7 +36,7 @@ public class RfTests
     {
         var folder = new MockDirectoryTreeBuilder("C:/B")
             .Folder("A", s=>s.Folder("Debug", i=>i.Folder("net9.0")
-            .Folder("net10.0")))
+            .Folder("net11.0")))
             .Object;
 
         new RedundantFolderScanner(folder, log.Object, LogOnlyStrategy.Instance).Scan();
@@ -49,7 +49,7 @@ public class RfTests
     {
         var folder = new MockDirectoryTreeBuilder("C:/Debug")
             .Folder("net9.0")
-            .Folder("net10.0")
+            .Folder("net11.0")
             .Object;
 
         new RedundantFolderScanner(folder, log.Object, LogOnlyStrategy.Instance).Scan();
@@ -62,7 +62,7 @@ public class RfTests
     {
         var folder = new MockDirectoryTreeBuilder("C:/Debug2")
             .Folder("net9.0")
-            .Folder("net10.0")
+            .Folder("net11.0")
             .Object;
 
         new RedundantFolderScanner(folder, log.Object, LogOnlyStrategy.Instance).Scan();

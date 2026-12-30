@@ -9,6 +9,7 @@
         <Nullable>enable</Nullable>
         <LangVersion>latest</LangVersion>
         <AnalysisLevel>latest</AnalysisLevel>
+		<Features>$(Features);runtime-async=on</Features>
     </PropertyGroup>
 
 	<Target Name="CopyPackage" AfterTargets="Pack">
