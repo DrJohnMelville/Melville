@@ -42,7 +42,6 @@ public class BlockMultiStream(
     private static void VerifySizeAndBlocks(Span<uint> sizes)
     {
         ProductionAssert(sizes[0] > 0);
-        Debug.Assert(sizes[0] == 4096); //technicall supports arbitrary block sizes, but we don't use them yet. so use the extra verification in debug builds
         ProductionAssert(sizes[2] != sizes[3]);
         ProductionAssert(sizes[1] != sizes[3]);
         ProductionAssert(sizes[1] != sizes[2]);
